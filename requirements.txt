@@ -4,3 +4,4 @@ chromadb
 sentence-transformers
 pandas
 python-dotenv
+protobuf<=3.20.3
