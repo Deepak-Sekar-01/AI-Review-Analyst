@@ -2,7 +2,7 @@
 
 Upload a CSV of user reviews. Ask product questions and get structured answers with citations verified against your actual data.
 
-**Live demo:** [PASTE_URL_AFTER_DEPLOY]
+**Live demo:** [https://ai-review-analyst-bb7yqm3m88kdxelzp53ane.streamlit.app/]
 
 ---
 
